@@ -23,6 +23,7 @@ export default function Home() {
         }
       } catch (error) {
         router.push("/auth/login");
+        //welcome to testing
       }
     };
 
